@@ -8,6 +8,12 @@
     },
     {
       "path": "./apps/organic-market-backend"
+    },
+    {
+      "path": "./apps/organic-market-web-e2e"
+    },
+    {
+      "path": "./apps/organic-market-web"
     }
   ]
 }

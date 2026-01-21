@@ -15,7 +15,7 @@
     "noUnusedLocals": true,
     "skipLibCheck": true,
     "strict": true,
-    "target": "es2022",
-    "customConditions": ["@organic-market/source"]
+    "target": "es2022"
+    //"customConditions": ["@organic-market/source"]
   }
 }
